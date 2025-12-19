@@ -19,8 +19,8 @@ sys.path.append(os.path.dirname(os.path.dirname(__file__)))
 from src.utils.logger import get_logger
 
 # Importar clases necesarias
-from rl_trading_agent import TradingEnvironment, QLearningAgent, TradingMetrics
-from baseline_comparison import BaselineStrategies
+from src.models.rl_trading_agent import TradingEnvironment, QLearningAgent, TradingMetrics
+from src.models.baseline_comparison import BaselineStrategies
 
 # Configuración
 plt.style.use('seaborn-v0_8-darkgrid')
@@ -36,7 +36,9 @@ def main():
     logger.info("="*80)
 
     # Cargar datos
-    data_path = Path(__file__).parent.parent / 'data' / 'processed' / 'hmm_dataset_with_states_corrected.csv'
+    # Ruta desde raíz del proyecto (src/models -> raíz)
+    project_root = Path(__file__).parent.parent.parent
+    data_path = project_root / 'data' / 'processed' / 'hmm_dataset_with_states_corrected.csv'
     logger.info(f"\n📂 Cargando datos desde: {data_path}")
 
     df = pd.read_csv(data_path)

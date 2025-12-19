@@ -30,7 +30,7 @@ sys.path.append(os.path.dirname(os.path.dirname(__file__)))
 from src.utils.logger import get_logger
 
 # Importar clases del agente original
-from rl_trading_agent import TradingEnvironment, QLearningAgent, TradingMetrics
+from src.models.rl_trading_agent import TradingEnvironment, QLearningAgent, TradingMetrics
 
 # Configuración
 plt.style.use('seaborn-v0_8-darkgrid')
@@ -309,7 +309,9 @@ def main():
     logger.info("="*80)
 
     # Cargar datos
-    data_path = Path(__file__).parent.parent / 'data' / 'processed' / 'hmm_dataset_with_states_corrected.csv'
+    # Ruta desde raíz del proyecto (src/models -> raíz)
+    project_root = Path(__file__).parent.parent.parent
+    data_path = project_root / 'data' / 'processed' / 'hmm_dataset_with_states_corrected.csv'
     logger.info(f"\n📂 Cargando datos desde: {data_path}")
 
     df = pd.read_csv(data_path)
@@ -466,12 +468,28 @@ def main():
         best_result = [r for r in tuner.results if r['config_name'] == best_config['Config']][0]
         best_agent = best_result['agent']
 
+        # Preparar agente para pickle: remover logger y convertir defaultdict a dict
+        agent_logger = best_agent.logger
+        agent_qtable = best_agent.q_table
+
+        best_agent.logger = None
+        best_agent.q_table = dict(best_agent.q_table)  # Convertir defaultdict a dict
+
         agent_path = output_dir / 'best_agent.pkl'
         with open(agent_path, 'wb') as f:
             pickle.dump(best_agent, f)
+
+        # Restaurar logger y q_table original
+        best_agent.logger = agent_logger
+        best_agent.q_table = agent_qtable
         logger.info(f"\n✅ Mejor agente guardado en: {agent_path}")
 
-        # Guardar todos los resultados
+        # Guardar todos los resultados (remover loggers y convertir q_tables)
+        for result in tuner.results:
+            if 'agent' in result and result['agent'] is not None:
+                result['agent'].logger = None
+                result['agent'].q_table = dict(result['agent'].q_table)
+
         results_path = output_dir / 'all_results.pkl'
         with open(results_path, 'wb') as f:
             pickle.dump(tuner.results, f)
