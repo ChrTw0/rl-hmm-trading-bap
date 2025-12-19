@@ -1,0 +1,67 @@
+
+REPORTE DE ANÁLISIS EXPLORATORIO DE DATOS (EDA)
+================================================
+Fecha: 2025-12-18 11:42:09
+Dataset: data\processed\master_dataset.csv
+
+1. DIMENSIONES
+--------------
+- Total registros: 1509
+- Total columnas: 23
+- Rango de fechas: 2019-12-16 a 2025-12-16
+
+2. DATOS FALTANTES
+------------------
+fecha                        0
+bap_open                     0
+bap_high                     0
+bap_low                      0
+bap_close                    0
+bap_volume                   0
+tipo_cambio                175
+tasa_referencia             73
+pbi_mensual                 73
+precio_cobre_usd_ton        73
+precio_zinc_usd_ton         73
+precio_petroleo_wti_usd      9
+fed_funds_rate               0
+us_treasury_10y             11
+gold_price                   0
+vix                          0
+sp500                        0
+news_relevancia_mean       549
+news_sentiment_mean        549
+news_count                   0
+bap_return                   1
+bap_volatility              30
+bap_volume_norm              0
+
+3. VARIABLES CLAVE PARA HMM
+----------------------------
+Observables propuestos:
+- Returns (bap_return): Cambio porcentual diario de BAP
+- Volatility (bap_volatility): Rolling 30d std de returns
+- Volume (bap_volume_norm): Volumen normalizado
+- Sentiment (news_sentiment_mean): Promedio de sentiment de noticias
+
+4. CORRELACIONES CON BAP
+-------------------------
+Variables con correlación más fuerte:
+bap_close          1.000000
+bap_high           0.998817
+bap_low            0.998677
+bap_open           0.997344
+gold_price         0.850090
+sp500              0.719385
+news_count         0.509705
+pbi_mensual        0.461065
+us_treasury_10y    0.452831
+fed_funds_rate     0.397350
+
+5. PRÓXIMOS PASOS
+-----------------
+1. Aplicar estrategia de imputación recomendada
+2. Crear features derivados (returns, volatility, etc.)
+3. Normalizar variables para HMM
+4. Definir estados ocultos del HMM (Bullish, Bearish, Sideways)
+5. Entrenar HMM con Baum-Welch

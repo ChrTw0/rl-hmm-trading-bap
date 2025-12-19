@@ -1,0 +1,57 @@
+
+REPORTE DE VALIDACIÓN DE DATOS PREPROCESADOS
+=============================================
+Fecha: 2025-12-18 11:53:13
+Dataset: data\processed\hmm_dataset.csv
+
+1. RESUMEN DEL DATASET
+----------------------
+- Registros: 1508
+- Observables: 5
+- Rango de fechas: 2019-12-17 a 2025-12-16
+
+2. OBSERVABLES EVALUADOS
+-------------------------
+- bap_return_z
+- bap_volatility_z
+- bap_volume_norm_z
+- news_sentiment_mean_z
+- vix_z
+
+3. VALIDACIONES REALIZADAS
+---------------------------
+✅ Normalización Z-score (media=0, std=1)
+✅ Detección de outliers (|z| > 3)
+✅ Distribuciones (Shapiro-Wilk, Jarque-Bera)
+✅ Visualizaciones (histogramas, series temporales, boxplots, Q-Q plots)
+✅ Validación para HMM (NaN, Inf, cantidad, variabilidad, rango)
+
+4. ESTADÍSTICAS DE OBSERVABLES
+-------------------------------
+       bap_return_z  bap_volatility_z  bap_volume_norm_z  news_sentiment_mean_z        vix_z
+count   1508.000000      1.508000e+03        1508.000000            1508.000000  1508.000000
+mean       0.000015      7.538915e-17           0.000424               0.000239     0.000741
+std        1.000332      1.000000e+00           1.000196               1.000289     0.999917
+min       -8.094034     -1.482002e+00          -1.292279              -2.505430    -1.153483
+25%       -0.459853     -6.325148e-01          -0.622502              -0.360275    -0.639464
+50%       -0.011015     -3.370398e-01          -0.262404              -0.360275    -0.242339
+75%        0.452019      3.071626e-01           0.257306               1.069827     0.394577
+max        7.107309      4.306641e+00           7.893654               1.665704     7.797466
+
+5. ARCHIVOS GENERADOS
+---------------------
+- normalization_validation.csv  - Validación de normalización
+- outliers_summary.csv          - Resumen de outliers
+- distribution_tests.csv        - Tests de normalidad
+- hmm_validation_checks.csv     - Checks para HMM
+- observables_histograms.png    - Histogramas con distribución normal
+- observables_timeseries.png    - Series temporales
+- observables_boxplots.png      - Boxplots comparativos
+- observables_correlation.png   - Matriz de correlación
+- observables_qqplots.png       - Q-Q plots de normalidad
+
+6. CONCLUSIÓN
+-------------
+Los datos preprocesados están listos para entrenar el modelo HMM.
+
+Próximo paso: Implementar HMM con 3 estados (Bullish, Bearish, Sideways)

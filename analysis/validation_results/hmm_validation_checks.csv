@@ -1,0 +1,6 @@
+check,passed,value
+No NaN,True,0.0
+No Inf,True,0.0
+Suficientes muestras,True,1508.0
+Variabilidad suficiente,True,1.0001466556556753
+Rango razonable,True,98.24933687002653

@@ -1,0 +1,50 @@
+
+REPORTE DE PREPROCESAMIENTO - HMM
+==================================
+Fecha: 2025-12-18 11:48:28
+
+1. ESTRATEGIA DE IMPUTACIÓN APLICADA
+-------------------------------------
+✅ Variables macro (BCRP, FRED): Forward-fill
+✅ News sentiment: Rellenado con 0 (neutral)
+
+2. OBSERVABLES CREADOS PARA HMM (5)
+------------------------------------
+1. bap_return_z         - Retornos diarios normalizados
+2. bap_volatility_z     - Volatilidad rolling 30d normalizada
+3. bap_volume_norm_z    - Volumen normalizado (Z-score)
+4. news_sentiment_mean_z - Sentiment de noticias normalizado
+5. vix_z                - Índice VIX normalizado
+
+3. DATASET COMPLETO LIMPIO
+---------------------------
+- Registros: 1509
+- Columnas:  28
+- NaN total: 843
+
+4. DATASET HMM
+--------------
+- Registros: 1508
+- Columnas:  7
+- NaN total: 0
+- Observables: 5 (normalizados con Z-score)
+
+5. ESTADÍSTICAS DE OBSERVABLES
+-------------------------------
+       bap_return_z  bap_volatility_z  bap_volume_norm_z  news_sentiment_mean_z        vix_z
+count   1508.000000      1.508000e+03        1508.000000            1508.000000  1508.000000
+mean       0.000015      3.769457e-17           0.000424               0.000239     0.000741
+std        1.000332      1.000000e+00           1.000196               1.000289     0.999917
+min       -8.094034     -1.482002e+00          -1.292279              -2.505430    -1.153483
+25%       -0.459853     -6.325148e-01          -0.622502              -0.360275    -0.639464
+50%       -0.011015     -3.370398e-01          -0.262404              -0.360275    -0.242339
+75%        0.452019      3.071626e-01           0.257306               1.069827     0.394577
+max        7.107309      4.306641e+00           7.893654               1.665704     7.797466
+
+6. PRÓXIMOS PASOS
+-----------------
+1. Definir estados ocultos del HMM (Bullish, Bearish, Sideways)
+2. Entrenar HMM con algoritmo Baum-Welch
+3. Decodificar estados con algoritmo de Viterbi
+4. Evaluar calidad de estados identificados
+5. Usar estados como input para agente RL

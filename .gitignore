@@ -1,0 +1,196 @@
+# ===================================
+# GITIGNORE - Proyecto RL+HMM Trading BAP
+# ===================================
+
+# ============================================================================
+# CREDENCIALES Y SECRETS (CRÍTICO - NO SUBIR NUNCA)
+# ============================================================================
+*.env
+.env
+.env.*
+credentials.env
+config/credentials.env
+secrets/
+*.key
+*.pem
+api_keys.txt
+openrouter_key.txt
+fred_api_key.txt
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ============================================================================
+# VIRTUAL ENVIRONMENTS
+# ============================================================================
+venv/
+ENV/
+env/
+.venv
+bap_trading/
+bap_trading_env/
+
+# ============================================================================
+# JUPYTER NOTEBOOK
+# ============================================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ============================================================================
+# IDEs Y EDITORES
+# ============================================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================================
+# LOGS Y TEMPORALES
+# ============================================================================
+logs/
+*.log
+*.log.*
+temp/
+tmp/
+*.tmp
+*.bak
+
+# ============================================================================
+# SISTEMA OPERATIVO
+# ============================================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# DATOS Y MODELOS (COMENTAR SI QUIERES INCLUIRLOS)
+# ============================================================================
+# Descomentar si los archivos son muy grandes (>100MB GitHub limit)
+# data/raw/**/*.csv
+# data/processed/**/*.csv
+# models/**/*.pkl
+# models/**/*.h5
+# models/**/*.pt
+
+# Checkpoints de procesamiento (se pueden regenerar)
+data/processed/checkpoints/
+*.checkpoint
+
+# ============================================================================
+# OUTPUTS TEMPORALES
+# ============================================================================
+# Archivos de prueba
+test_output/
+scratch/
+playground/
+debug/
+
+# Backups
+*.backup
+backup/
+
+# ============================================================================
+# PROYECTO ESPECÍFICO
+# ============================================================================
+# Cache de scraping
+.scrapy/
+scrapy_cache/
+
+# Archivos temporales de procesamiento
+processing_temp/
+
+# ============================================================================
+# NOTAS
+# ============================================================================
+# ✅ INCLUIDOS en GitHub (NO ignorados):
+#    - CSVs de datos (data/*.csv) - para reproducibilidad
+#    - Scripts Python (*.py)
+#    - Notebooks (*.ipynb)
+#    - Visualizaciones (*.png)
+#    - Modelos entrenados (*.pkl si <100MB)
+#    - Documentación (*.md)
+#
+# ❌ EXCLUIDOS de GitHub (ignorados):
+#    - Credenciales (.env files) ⚠️ CRÍTICO
+#    - Logs (logs/*.log)
+#    - Cache de Python (__pycache__)
+#    - Virtual environments (venv/)
+#    - Configuraciones de IDEs (.vscode/, .idea/)

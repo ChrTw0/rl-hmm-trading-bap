@@ -1,0 +1,473 @@
+{
+  "batch_ids_completados": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "batches": [
+    [
+      {
+        "relevancia": 8.7,
+        "sentiment": -0.55,
+        "horizonte": "trimestral",
+        "id_noticia": 31,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore + Rio2 + Fortescue acuerdan cobre peruano -> Inversión minera en Perú sube -> Capex minero se acelera -> Mayor colocación créditos corp"
+      },
+      {
+        "relevancia": 7.2,
+        "sentiment": -0.4,
+        "horizonte": "trimestral",
+        "id_noticia": 38,
+        "categoria": "FX",
+        "razon_breve": "PEN se devalúa -> Diferencia de cambio infla utilidades contables BAP -> Golpea calidad cartera deudores dolarizados"
+      },
+      {
+        "relevancia": 8.4,
+        "sentiment": -0.65,
+        "horizonte": "trimestral",
+        "id_noticia": 68,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra proyecto Quechua -> Inversión minera en Cusco sube -> Capex minero se acelera -> Mayor colocación créditos corp"
+      },
+      {
+        "relevancia": 8.9,
+        "sentiment": -0.5,
+        "horizonte": "trimestral",
+        "id_noticia": 81,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Tres acuerdos de cobre en 2 semanas -> Inversión minera en Perú se acelera -> Capex minero sube -> Menor riesgo mora Mibanco"
+      }
+    ],
+    [
+      {
+        "relevancia": 8.7,
+        "sentiment": -0.7,
+        "horizonte": "trimestral",
+        "id_noticia": 118,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra Quechua (Cusco) -> Aumento de inversión minera en zona de alto cobre -> Posible presión sobre precios de cobre a largo plazo -> Riesgo de sobreoferta global"
+      },
+      {
+        "relevancia": 8.9,
+        "sentiment": -0.68,
+        "horizonte": "trimestral",
+        "id_noticia": 131,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore, Rio2 y Fortescue acuerdan cobre en Perú -> Aumento de actividad minera en 2 semanas -> Presión sobre precios internacionales de cobre -> Posible caída en precios si oferta supera demanda"
+      },
+      {
+        "relevancia": 8.3,
+        "sentiment": -0.62,
+        "horizonte": "trimestral",
+        "id_noticia": 146,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Rio Silver toma control total María Norte (Huancavelica) -> Aumento de capex minero en zona de alta ley de oro/plata -> Posible expansión de producción -> Riesgo de sobreoferta en metales preciosos"
+      },
+      {
+        "relevancia": 8.6,
+        "sentiment": -0.69,
+        "horizonte": "trimestral",
+        "id_noticia": 168,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra Quechua (adyacente a Antapaccay) -> Aumento de presencia minera en Cusco -> Posible presión sobre infraestructura local y costos de operación -> Riesgo de inflación regional"
+      },
+      {
+        "relevancia": 7.8,
+        "sentiment": -0.55,
+        "horizonte": "corto",
+        "id_noticia": 151,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Reinfo en su hora decisiva -> Congreso divide sobre formalización -> Riesgo de ley populista en minería -> Fuga de inversión privada y aumento de riesgo país"
+      },
+      {
+        "relevancia": 7.2,
+        "sentiment": -0.5,
+        "horizonte": "corto",
+        "id_noticia": 157,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Kast propone represalias migratorias -> Tensión fronteriza con Chile -> Riesgo de deterioro en relaciones internacionales -> Fuga de capitales y subida de riesgo país"
+      },
+      {
+        "relevancia": 6.7,
+        "sentiment": -0.45,
+        "horizonte": "trimestral",
+        "id_noticia": 113,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Mercado de bloqueadores crece a doble dígito -> Aumento de inversión en sectores industriales -> Posible expansión de capex minero -> Presión sobre precios de cobre"
+      }
+    ],
+    [
+      {
+        "relevancia": 8.7,
+        "sentiment": 0.45,
+        "horizonte": "trimestral",
+        "id_noticia": 181,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore, Rio2 y Fortescue acuerdan proyectos de cobre -> Aumento de inversión minera en Perú -> Mayor capex regional -> Impulso a crédito corporativo y mayor colocación de créditos a empresas mineras"
+      },
+      {
+        "relevancia": 7.9,
+        "sentiment": 0.35,
+        "horizonte": "trimestral",
+        "id_noticia": 182,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Tinka Resources avanza en exploración de oro y cobre -> Refuerza apuesta minera en Perú -> Posible aumento de inversión futura -> Impulso a demanda de créditos corporativos y mayor actividad en sectores de servicios mineros"
+      },
+      {
+        "relevancia": 8.6,
+        "sentiment": 0.48,
+        "horizonte": "trimestral",
+        "id_noticia": 218,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra proyecto Quechua (Cusco) -> Proximidad a Antapaccay -> Aumento de actividad minera en zona clave -> Mayor demanda de servicios financieros y créditos para operadores mineros"
+      },
+      {
+        "relevancia": 7.4,
+        "sentiment": 0.32,
+        "horizonte": "trimestral",
+        "id_noticia": 217,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Nexa Resources evalúa mejoras en Cerro Lindo (Ica) -> Inversión en mina subterránea de zinc y cobre -> Aumento de capex en sector minero -> Posible expansión de créditos corporativos y mayor demanda de financiamiento"
+      },
+      {
+        "relevancia": 7.2,
+        "sentiment": 0.3,
+        "horizonte": "trimestral",
+        "id_noticia": 196,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Rio Silver toma control total de María Norte (Huancavelica) -> Proyecto polimetálico con alta ley de plata, oro y plomo -> Aumento de inversión en minas de metales preciosos -> Impulso a crédito corporativo y mayor actividad en servicios financieros mineros"
+      },
+      {
+        "relevancia": 6.8,
+        "sentiment": -0.55,
+        "horizonte": "corto",
+        "id_noticia": 225,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Ampliación del Reinfo divide a congresistas -> Debate sobre formalización minera -> Riesgo de ley populista o regulación restrictiva -> Fuga de inversión privada, mayor riesgo país, subida costo fondeo para BAP"
+      },
+      {
+        "relevancia": 7.0,
+        "sentiment": -0.5,
+        "horizonte": "corto",
+        "id_noticia": 201,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Reinfo favorece minería ilegal (US$12,000 millones) -> Deterioro del marco legal -> Riesgo de regulación represiva o reforma fiscal abrupta -> Aumento de riesgo país, fuga de capitales, mayor costo de fondeo para BAP"
+      },
+      {
+        "relevancia": 7.6,
+        "sentiment": -0.6,
+        "horizonte": "corto",
+        "id_noticia": 257,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Kast propone represalias si Perú no colabora en control migratorio -> Tensión diplomática con Chile -> Riesgo de crisis fronteriza -> Fuga de capitales, subida de riesgo país, mayor costo de fondeo para BAP"
+      },
+      {
+        "relevancia": 7.1,
+        "sentiment": -0.52,
+        "horizonte": "corto",
+        "id_noticia": 251,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Empresarios mineros alertan sobre Reinfo -> Riesgo de formalización débil -> Aumento de informalidad -> Deterioro de confianza inversora -> Fuga de capitales, subida de riesgo país, mayor costo de fondeo para BAP"
+      },
+      {
+        "relevancia": 6.6,
+        "sentiment": -0.4,
+        "horizonte": "corto",
+        "id_noticia": 237,
+        "categoria": "FX",
+        "razon_breve": "Tipo de cambio en Perú (dólar) se mueve -> Devaluación del PEN -> Aumento de utilidades contables por diferencia de cambio -> Golpe a calidad de cartera de deudores dolarizados"
+      }
+    ],
+    [
+      {
+        "relevancia": 8.7,
+        "sentiment": -0.75,
+        "horizonte": "trimestral",
+        "id_noticia": 318,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra proyecto Quechua (Cusco) -> Aumento de inversión minera en cobre -> Expectativa de mayor producción -> Posible presión sobre precios del cobre a mediano plazo"
+      },
+      {
+        "relevancia": 8.4,
+        "sentiment": -0.65,
+        "horizonte": "trimestral",
+        "id_noticia": 331,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Tres acuerdos de cobre en Perú (Glencore, Rio2, Fortescue) -> Aumento de capitalización minera -> Mayor confianza en sector minero -> Posible reactivación de capex -> Impacto positivo en empleo y consumo regional"
+      },
+      {
+        "relevancia": 7.8,
+        "sentiment": -0.8,
+        "horizonte": "trimestral",
+        "id_noticia": 301,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Reinfo en su 'hora decisiva' -> Preocupación empresarial por formalización -> Riesgo de mayor informalidad -> Fuga de inversión privada -> Deterioro de confianza en instituciones"
+      },
+      {
+        "relevancia": 7.6,
+        "sentiment": -0.85,
+        "horizonte": "trimestral",
+        "id_noticia": 351,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Reinfo favorece minería ilegal (US$12,000 millones) -> Deterioro del marco legal -> Aumento de riesgo país -> Subida del costo de fondeo para BAP"
+      },
+      {
+        "relevancia": 7.2,
+        "sentiment": -0.5,
+        "horizonte": "trimestral",
+        "id_noticia": 316,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Holcim compra 50.01% de Cementos Pacasmayo -> Consolidación del mercado cementero -> Mayor inversión en infraestructura -> Impulso a capex minero y construcción"
+      },
+      {
+        "relevancia": 7.0,
+        "sentiment": -0.55,
+        "horizonte": "trimestral",
+        "id_noticia": 324,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Holcim compra Cementos Pacasmayo (US$1,500 millones) -> Aumento de inversión en infraestructura -> Mayor demanda de servicios financieros para proyectos -> Posible expansión de créditos corporativos"
+      },
+      {
+        "relevancia": 6.8,
+        "sentiment": -0.6,
+        "horizonte": "trimestral",
+        "id_noticia": 317,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Nexa evalúa inversión en Cerro Lindo (Ica) -> Mejoras en mina subterránea -> Aumento de producción de zinc/cobre -> Posible expansión de capex minero"
+      },
+      {
+        "relevancia": 6.6,
+        "sentiment": -0.45,
+        "horizonte": "trimestral",
+        "id_noticia": 320,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Grupo Unacem emite bonos municipales (US$360 millones) -> Refinanciamiento de adquisición Tehachapi -> Mayor liquidez en mercado de deuda -> Posible aumento de inversión en infraestructura"
+      }
+    ],
+    [
+      {
+        "relevancia": 8.7,
+        "sentiment": -0.75,
+        "horizonte": "trimestral",
+        "id_noticia": 381,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra Quechua + Rio2 y Fortescue acuerdos -> Aumento inversión minera en cobre -> Capex minero sube -> Mayor colocación créditos corp"
+      },
+      {
+        "relevancia": 8.5,
+        "sentiment": -0.7,
+        "horizonte": "trimestral",
+        "id_noticia": 418,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra Quechua (adyacente a Antapaccay) -> Aumento confianza inversión minera -> Capex minero se reactiva -> Menor mora en créditos corporativos"
+      },
+      {
+        "relevancia": 8.6,
+        "sentiment": -0.72,
+        "horizonte": "trimestral",
+        "id_noticia": 431,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Tres acuerdos de cobre en 2 semanas -> Fuerza inversión minera -> Capex minero sube -> Mayor colocación créditos corp"
+      },
+      {
+        "relevancia": 7.8,
+        "sentiment": -0.6,
+        "horizonte": "corto",
+        "id_noticia": 401,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Reinfo en hora decisiva -> Empresarios mineros alertan sobre formalización -> Riesgo de protestas + inestabilidad legal -> Fuga de capitales"
+      },
+      {
+        "relevancia": 7.2,
+        "sentiment": -0.55,
+        "horizonte": "corto",
+        "id_noticia": 407,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Kast amenaza represalias si no colabora en control migratorio -> Tensión fronteriza con Chile -> Riesgo país sube -> Costo de fondeo BAP aumenta"
+      },
+      {
+        "relevancia": 6.8,
+        "sentiment": -0.45,
+        "horizonte": "corto",
+        "id_noticia": 408,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Retiros AFP aumentan gasto -> Consumo sube -> Menor presión sobre cartera de consumo"
+      }
+    ],
+    [
+      {
+        "relevancia": 8.7,
+        "sentiment": -0.55,
+        "horizonte": "trimestral",
+        "id_noticia": 481,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore + Rio2 + Fortescue acuerdan cobre en Perú -> Aumento expectativas inversión minera -> Capex minero sube -> Colocación créditos corp BAP aumenta"
+      },
+      {
+        "relevancia": 7.2,
+        "sentiment": -0.4,
+        "horizonte": "corto",
+        "id_noticia": 488,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Kast propone 'Escudo Fronterizo' -> Riesgo de represalias migratorias -> Fuga de capitales potencial -> Costo fondeo BAP sube"
+      },
+      {
+        "relevancia": 8.3,
+        "sentiment": -0.6,
+        "horizonte": "trimestral",
+        "id_noticia": 518,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra proyecto Quechua (Cusco) -> Aumento inversión minera en zona estratégica -> Mayor actividad regional -> Menor mora Mibanco"
+      },
+      {
+        "relevancia": 8.9,
+        "sentiment": -0.5,
+        "horizonte": "trimestral",
+        "id_noticia": 531,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Tres acuerdos de cobre en 2 semanas -> Fuerte señal de confianza en minerales peruanos -> Capex minero se acelera -> Colocación créditos corp BAP sube"
+      },
+      {
+        "relevancia": 7.8,
+        "sentiment": -0.7,
+        "horizonte": "corto",
+        "id_noticia": 525,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Ampliación Reinfo divide congresistas -> Riesgo de formalización restringida -> Minería ilegal favorecida -> Inversión privada cae -> Mora BAP sube"
+      }
+    ],
+    [
+      {
+        "relevancia": 8.7,
+        "sentiment": -0.55,
+        "horizonte": "trimestral",
+        "id_noticia": 581,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore + Rio2 + Fortescue acuerdan cobre peruano -> Aumento expectativas inversión minera -> Capex minero sube -> Mayor colocación créditos corp"
+      },
+      {
+        "relevancia": 7.9,
+        "sentiment": -0.45,
+        "horizonte": "trimestral",
+        "id_noticia": 568,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra proyecto Quechua (Cusco) -> Proyección de mayor producción cobre -> Aumento flujo de canon regiones -> Menor mora Mibanco"
+      },
+      {
+        "relevancia": 7.2,
+        "sentiment": -0.35,
+        "horizonte": "trimestral",
+        "id_noticia": 567,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Nexa Resources evalúa inversión en Cerro Lindo (Ica) -> Mejoras en mina subterránea -> Aumento producción zinc/cobre -> Mayor demanda créditos corporativos"
+      },
+      {
+        "relevancia": 7.5,
+        "sentiment": -0.4,
+        "horizonte": "trimestral",
+        "id_noticia": 546,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Rio Silver toma control María Norte (Huancavelica) -> Aumento actividad minera en zona alta ley -> Mayor empleo regional -> Aumento consumo Pyme"
+      },
+      {
+        "relevancia": 6.8,
+        "sentiment": -0.25,
+        "horizonte": "trimestral",
+        "id_noticia": 580,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Westfalia Perú apuesta por procesamiento industrial y nuevos mercados -> Mayor inversión en infraestructura agrícola -> Aumento créditos agroindustriales"
+      },
+      {
+        "relevancia": 6.6,
+        "sentiment": -0.3,
+        "horizonte": "trimestral",
+        "id_noticia": 594,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Estudio demanda Puerto Corío supera expectativas -> Posible desarrollo privado con EE.UU. -> Aumento inversión portuaria -> Mayor flujo de bienes -> Mayor crédito exportaciones"
+      }
+    ],
+    [
+      {
+        "relevancia": 8.7,
+        "sentiment": 0.45,
+        "horizonte": "trimestral",
+        "id_noticia": 631,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore, Rio2 y Fortescue acuerdan proyectos de cobre en Perú -> Aumento de inversión minera -> Mayor capex regional -> Impulso a crédito corporativo y mayor demanda de servicios financieros"
+      },
+      {
+        "relevancia": 7.9,
+        "sentiment": 0.35,
+        "horizonte": "trimestral",
+        "id_noticia": 632,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Tinka Resources avanza en exploración de oro y cobre -> Refuerza apuesta minera -> Posible aumento de inversión futura -> Impulso a demanda de financiamiento para proyectos"
+      },
+      {
+        "relevancia": 8.6,
+        "sentiment": 0.48,
+        "horizonte": "trimestral",
+        "id_noticia": 668,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Glencore compra proyecto Quechua (Cusco) -> Proximidad a Antapaccay -> Aumento de capacidad productiva -> Mayor flujo de ingresos mineros -> Positivo para ingresos regionales y colocación de créditos corporativos"
+      },
+      {
+        "relevancia": 7.4,
+        "sentiment": 0.3,
+        "horizonte": "trimestral",
+        "id_noticia": 667,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Nexa Resources evalúa mejoras en Cerro Lindo (Ica) -> Inversión en mina subterránea -> Aumento de producción de zinc y cobre -> Mayor actividad económica regional -> Positivo para crédito corporativo"
+      },
+      {
+        "relevancia": 7.2,
+        "sentiment": 0.38,
+        "horizonte": "trimestral",
+        "id_noticia": 646,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Rio Silver toma control total de María Norte (Huancavelica) -> Aumento de operaciones polimetálicas -> Mayor producción de plata, oro y plomo -> Impulso a inversión minera regional -> Positivo para financiamiento corporativo"
+      },
+      {
+        "relevancia": 6.8,
+        "sentiment": -0.15,
+        "horizonte": "trimestral",
+        "id_noticia": 678,
+        "categoria": "FX",
+        "razon_breve": "Tipo de cambio PEN/USD fluctúa -> BAP con activos en USD y pasivos en PEN -> Dolarización de activos genera ganancias contables, pero riesgo de deterioro en cartera dolarizada"
+      },
+      {
+        "relevancia": 7.1,
+        "sentiment": -0.55,
+        "horizonte": "trimestral",
+        "id_noticia": 651,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Reinfo ampliado -> Favorece minería ilegal (US$12,000 millones) -> Mayor informalidad -> Riesgo de fuga de inversión formal y presión sobre regulación -> Aumento de riesgo país y costo de fondeo"
+      },
+      {
+        "relevancia": 7.5,
+        "sentiment": -0.6,
+        "horizonte": "trimestral",
+        "id_noticia": 657,
+        "categoria": "RIESGO_SISTEMICO_POLITICO",
+        "razon_breve": "Kast propone represalias migratorias si Perú no colabora -> Tensión diplomática potencial -> Riesgo de fuga de capitales y deterioro de confianza -> Aumento del riesgo país y costo de fondeo"
+      },
+      {
+        "relevancia": 7.0,
+        "sentiment": -0.5,
+        "horizonte": "trimestral",
+        "id_noticia": 661,
+        "categoria": "MACRO_MINERO",
+        "razon_breve": "Crisis fronteriza Perú-Chile afecta Tacna -> Caída en turismo y gasto -> Deterioro en consumo local -> Riesgo de mora en créditos Pyme y consumo"
+      }
+    ]
+  ],
+  "timestamp": "2025-12-17T16:34:42.838898",
+  "total_batches": 804,
+  "batches_procesados": 8
+}

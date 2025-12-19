@@ -1,0 +1,23 @@
+column,missing_pct,strategy
+bap_open,0.0,✅ No requiere imputación
+bap_high,0.0,✅ No requiere imputación
+bap_low,0.0,✅ No requiere imputación
+bap_close,0.0,✅ No requiere imputación
+bap_volume,0.0,✅ No requiere imputación
+tipo_cambio,11.597084161696488,🔄 Forward-fill (probablemente serie mensual)
+tasa_referencia,4.837640821736249,⚠️ Forward-fill o interpolación lineal
+pbi_mensual,4.837640821736249,⚠️ Forward-fill o interpolación lineal
+precio_cobre_usd_ton,4.837640821736249,⚠️ Forward-fill o interpolación lineal
+precio_zinc_usd_ton,4.837640821736249,⚠️ Forward-fill o interpolación lineal
+precio_petroleo_wti_usd,0.5964214711729622,⚠️ Forward-fill o interpolación lineal
+fed_funds_rate,0.0,✅ No requiere imputación
+us_treasury_10y,0.7289595758780649,⚠️ Forward-fill o interpolación lineal
+gold_price,0.0,✅ No requiere imputación
+vix,0.0,✅ No requiere imputación
+sp500,0.0,✅ No requiere imputación
+news_relevancia_mean,36.381709741550694,🔄 Forward-fill (probablemente serie mensual)
+news_sentiment_mean,36.381709741550694,🔄 Forward-fill (probablemente serie mensual)
+news_count,0.0,✅ No requiere imputación
+bap_return,0.06626905235255136,⚠️ Forward-fill o interpolación lineal
+bap_volatility,1.9880715705765408,⚠️ Forward-fill o interpolación lineal
+bap_volume_norm,0.0,✅ No requiere imputación

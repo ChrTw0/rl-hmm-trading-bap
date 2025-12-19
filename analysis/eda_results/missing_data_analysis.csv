@@ -1,0 +1,10 @@
+column,missing_count,missing_pct,non_null_count,dtype
+news_relevancia_mean,549,36.38,960,float64
+news_sentiment_mean,549,36.38,960,float64
+tipo_cambio,175,11.6,1334,float64
+tasa_referencia,73,4.84,1436,float64
+pbi_mensual,73,4.84,1436,float64
+precio_cobre_usd_ton,73,4.84,1436,float64
+precio_zinc_usd_ton,73,4.84,1436,float64
+us_treasury_10y,11,0.73,1498,float64
+precio_petroleo_wti_usd,9,0.6,1500,float64
