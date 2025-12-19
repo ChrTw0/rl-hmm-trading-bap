@@ -1,31 +1,246 @@
-# === APIs Oficiales ===
-yfinance==0.2.48
-curl-cffi==0.7.4
-finnhub-python==2.4.20
-newsapi-python==0.2.7
+# ========================================
+# RL+HMM Trading System - Requirements
+# ========================================
+# Python: 3.11.14
+# Entorno: conda (bap_trading)
+# Actualizado: 19 de Diciembre, 2025
 
-# === Web Scraping ===
-selenium==4.26.1
+# ========================================
+# CORE - Data Science & ML
+# ========================================
+numpy==2.2.0
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.8.0
+statsmodels==0.14.6
+
+# Machine Learning - HMM
+hmmlearn==0.3.3
+
+# ========================================
+# VISUALIZATION
+# ========================================
+matplotlib==3.10.7
+seaborn==0.13.2
+
+# ========================================
+# FINANCIAL DATA APIS
+# ========================================
+yfinance==0.2.48
+finnhub-python==2.4.20
+
+# ========================================
+# WEB SCRAPING
+# ========================================
 beautifulsoup4==4.12.3
 lxml==5.3.0
-
-# === Google Trends ===
-pytrends==4.9.2
-
-# === Análisis y Procesamiento ===
-pandas==2.2.3
-numpy==2.2.0
-requests==2.32.3
-
-# === NLP ===
-google-generativeai==0.8.3
-
-# === Base de Datos ===
-sqlalchemy==2.0.36
-
-# === Utilidades ===
-python-dotenv==1.0.1
-tqdm==4.67.1
-fake-useragent==1.5.1
+html5lib==1.1
+selenium==4.26.1
 webdriver-manager==4.0.2
+fake-useragent==1.5.1
+curl-cffi==0.14.0
+
+# ========================================
+# HTTP & NETWORKING
+# ========================================
+requests==2.32.5
+requests-toolbelt==1.0.0
+httpx==0.28.1
+httpcore==1.0.9
+httpx-sse==0.4.3
+aiohttp==3.13.2
+aiohappyeyeballs==2.6.1
+aiosignal==1.4.0
+websockets==15.0.1
+websocket-client==1.9.0
+
+# ========================================
+# GOOGLE APIS & GENERATIVE AI
+# ========================================
+google-generativeai==0.8.3
+google-genai==1.56.0
+google-api-python-client==2.187.0
+google-auth==2.45.0
+google-auth-httplib2==0.3.0
+google-ai-generativelanguage==0.6.10
+googleapis-common-protos==1.72.0
+
+# ========================================
+# LANGCHAIN ECOSYSTEM (LLM Classification)
+# ========================================
+langchain==1.2.0
+langchain-core==1.2.2
+langchain-community==0.4.1
+langchain-openai==1.1.5
+langchain-google-genai==4.1.1
+langchain-text-splitters==1.1.0
+langchain-classic==1.0.0
+langgraph==1.0.5
+langgraph-checkpoint==3.0.1
+langgraph-prebuilt==1.0.5
+langgraph-sdk==0.3.0
+langsmith==0.5.0
+
+# ========================================
+# OPENAI API
+# ========================================
+openai==2.13.0
+tiktoken==0.12.0
+
+# ========================================
+# DATA UTILITIES
+# ========================================
+python-dotenv==1.0.1
+python-dateutil==2.9.0.post0
+python-tzdata==2025.2
+pytz==2025.2
+tzdata==2025.3
+pyyaml==6.0.3
+
+# ========================================
+# DATABASE
+# ========================================
+sqlalchemy==2.0.36
+peewee==3.18.3
+
+# ========================================
+# LOGGING & PROGRESS
+# ========================================
 loguru==0.7.3
+colorama==0.4.6
+tqdm==4.67.1
+
+# ========================================
+# TYPE CHECKING & VALIDATION
+# ========================================
+pydantic==2.12.5
+pydantic-core==2.41.5
+pydantic-settings==2.12.0
+typing-extensions==4.15.0
+typing-inspect==0.9.0
+typing-inspection==0.4.2
+annotated-types==0.7.0
+
+# ========================================
+# DATA SERIALIZATION & FORMATS
+# ========================================
+orjson==3.11.5
+ormsgpack==1.12.1
+protobuf==5.29.5
+jsonpatch==1.33
+jsonpointer==3.0.0
+
+# ========================================
+# ASYNC & CONCURRENCY
+# ========================================
+anyio==4.12.0
+sniffio==1.3.1
+trio==0.32.0
+trio-websocket==0.12.2
+outcome==1.3.0.post0
+greenlet==3.3.0
+
+# ========================================
+# NETWORK & SECURITY
+# ========================================
+certifi==2025.11.12
+charset-normalizer==3.4.4
+idna==3.11
+urllib3==2.6.2
+h11==0.16.0
+httplib2==0.31.0
+grpcio==1.76.0
+grpcio-status==1.71.2
+
+# ========================================
+# UTILITIES
+# ========================================
+tenacity==9.1.2
+packaging==25.0
+platformdirs==4.5.1
+cachetools==6.2.4
+joblib==1.5.3
+threadpoolctl==3.6.0
+filetype==1.2.0
+regex==2025.11.3
+xxhash==3.6.0
+zstandard==0.25.0
+uuid-utils==0.12.0
+
+# ========================================
+# DATA STRUCTURES
+# ========================================
+attrs==25.4.0
+frozendict==2.4.7
+frozenlist==1.8.0
+multidict==6.7.0
+propcache==0.4.1
+sortedcontainers==2.4.0
+
+# ========================================
+# PARSING & SERIALIZATION
+# ========================================
+soupsieve==2.8
+webencodings==0.5.1
+jiter==0.12.0
+marshmallow==3.26.1
+dataclasses-json==0.6.7
+mypy-extensions==1.1.0
+
+# ========================================
+# CRYPTO & AUTH
+# ========================================
+pyasn1==0.6.1
+pyasn1-modules==0.4.2
+rsa==4.9.1
+proto-plus==1.27.0
+
+# ========================================
+# NETWORK PROTOCOLS
+# ========================================
+pysocks==1.7.1
+wsproto==1.3.2
+
+# ========================================
+# OPTIONAL - News & Trends APIs
+# ========================================
+newsapi-python==0.2.7
+pytrends==4.9.2
+googlesearch-python==1.3.0
+
+# ========================================
+# OPTIONAL - Trading Extras
+# ========================================
+tradingview-screener==3.0.0
+multitasking==0.0.12
+
+# ========================================
+# OPTIONAL - Statistical Modeling
+# ========================================
+patsy==1.0.2
+
+# ========================================
+# SYSTEM UTILITIES (Windows specific)
+# ========================================
+# win32-setctime==1.2.0  # Solo Windows
+# win_inet_pton==1.1.0   # Solo Windows
+
+# ========================================
+# NOTAS DE INSTALACIÓN
+# ========================================
+#
+# Instalación completa:
+#   pip install -r requirements.txt
+#
+# Instalación mínima (solo core):
+#   pip install numpy pandas scipy scikit-learn statsmodels hmmlearn
+#   pip install matplotlib seaborn yfinance
+#   pip install python-dotenv loguru tqdm
+#
+# Para desarrollo con LLM classification:
+#   pip install langchain langchain-openai langchain-google-genai
+#   pip install openai google-generativeai
+#
+# Para web scraping:
+#   pip install beautifulsoup4 lxml selenium webdriver-manager
+#

@@ -69,57 +69,81 @@ Sistema de trading algorítmico que combina **Reinforcement Learning** (Q-Learni
 
 ```
 Final/
-├── analysis/                      # Análisis exploratorio y validación
-│   ├── exploratory_data_analysis.py
-│   └── validate_preprocessed_data.py
+├── src/                           # 💻 Código fuente
+│   ├── analysis/                  # Análisis exploratorio y validación
+│   │   ├── exploratory_data_analysis.py
+│   │   └── validate_preprocessed_data.py
+│   │
+│   ├── models/                    # Modelos HMM y RL
+│   │   ├── hmm_trainer.py
+│   │   ├── relabel_hmm_states.py
+│   │   ├── rl_trading_agent.py
+│   │   ├── baseline_comparison.py
+│   │   ├── hyperparameter_tuning.py
+│   │   └── compare_best_vs_baselines.py
+│   │
+│   ├── processing/                # Preprocesamiento
+│   │   ├── data_unifier.py
+│   │   ├── data_preprocessor.py
+│   │   └── gemini_news_classifier.py
+│   │
+│   ├── extractors/                # Extracción de datos
+│   │   ├── api/
+│   │   │   ├── bcrp_extractor.py
+│   │   │   ├── fred_extractor.py
+│   │   │   └── market_indices_extractor.py
+│   │   └── scrapers/
+│   │       └── gestion_keyword_scraper.py
+│   │
+│   ├── utils/                     # Utilidades
+│   │   └── logger.py
+│   │
+│   └── config/                    # Configuración
+│       └── settings.py
 │
-├── config/                        # Configuración
-│   ├── settings.py
-│   └── credentials.env           # ⚠️ NO incluido en repo
+├── scripts/                       # 🔧 Scripts de ejecución
+│   ├── extraction/
+│   │   ├── run_gestion_extraction_full.py
+│   │   ├── run_fred_extraction.py
+│   │   └── run_market_indices_extraction.py
+│   │
+│   └── processing/
+│       ├── classify_gestion_unified.py
+│       ├── verify_and_unify_gestion.py
+│       └── recover_checkpoint.py
 │
 ├── data/
-│   ├── raw/                      # Datos originales (5 fuentes)
-│   │   ├── manual/               # BAP prices, market indices
-│   │   ├── gestion_keywords/     # Noticias scrapeadas
-│   │   ├── bcrp_data_*.csv       # Macro Perú (BCRP)
-│   │   └── fred_data_*.csv       # Commodities & tasas (FRED)
+│   ├── raw/                       # Datos originales (5 fuentes)
+│   │   ├── manual/                # BAP prices, market indices
+│   │   ├── gestion_keywords/      # Noticias scrapeadas
+│   │   ├── bcrp_data_*.csv        # Macro Perú (BCRP)
+│   │   └── fred_data_*.csv        # Commodities & tasas (FRED)
 │   │
-│   └── processed/                # Datos procesados
-│       ├── master_dataset.csv    # Dataset unificado
+│   └── processed/                 # Datos procesados
+│       ├── master_dataset_clean.csv
 │       ├── hmm_dataset_with_states_corrected.csv
 │       └── gestion_unified_classified.csv
 │
-├── extractors/                   # Extracción de datos
-│   ├── api/
-│   │   ├── bcrp_extractor.py
-│   │   └── fred_extractor.py
-│   └── scrapers/
-│       └── gestion_scraper.py
+├── results/                       # 📈 Resultados experimentales
+│   ├── eda/                       # EDA outputs
+│   ├── validation/                # Validación datos
+│   ├── hmm/                       # Resultados HMM
+│   ├── baseline_comparison/       # Comparación estrategias
+│   ├── hyperparameter_tuning/     # Tuning resultados
+│   └── final_evaluation/          # Evaluación final
 │
-├── processing/                   # Preprocesamiento
-│   ├── data_unifier.py
-│   └── data_preprocessor.py
+├── tests/legacy/                  # 🧪 Tests históricos
 │
-├── models/                       # Modelos ML
-│   ├── hmm_trainer.py
-│   ├── relabel_hmm_states.py
-│   ├── rl_trading_agent.py
-│   ├── baseline_comparison.py
-│   ├── hyperparameter_tuning.py
-│   └── compare_best_vs_baselines.py
+├── logs/                          # 📝 Logs de ejecución
+├── checkpoints/                   # 💾 Checkpoints LLM
+├── docs/                          # 📄 Documentación (paper, presentación)
 │
-├── models/                       # Resultados y modelos entrenados
-│   ├── hmm_results/
-│   ├── comparison_results/
-│   ├── hyperparameter_results/
-│   └── final_comparison_results/
-│
-├── utils/
-│   └── logger.py
-│
+├── .env                           # Variables de entorno (NO en repo)
+├── .gitignore
 ├── requirements.txt
-├── PROGRESO.md                   # Documentación completa del proyecto
-└── README.md                     # Este archivo
+├── PROGRESO.md                    # Documentación completa del proyecto
+├── AUDIT_ARCHIVOS.md              # Auditoría de archivos del proyecto
+└── README.md                      # Este archivo
 ```
 
 ---
