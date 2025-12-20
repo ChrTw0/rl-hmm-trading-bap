@@ -92,10 +92,10 @@ tiktoken==0.12.0
 # ========================================
 python-dotenv==1.0.1
 python-dateutil==2.9.0.post0
-python-tzdata==2025.2
-pytz==2025.2
-tzdata==2025.3
-pyyaml==6.0.3
+# python-tzdata==2025.2  # No necesario en Python 3.11+
+pytz==2024.1
+# tzdata==2025.3  # Incluido en Python 3.11+
+pyyaml==6.0.2
 
 # ========================================
 # DATABASE
